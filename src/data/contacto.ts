@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = '5493516431504';
+const WHATSAPP_NUMBER = '5493517074859';
 const WHATSAPP_DEFAULT_MESSAGE = '¡Hola! Quiero consultar por tus planes de entrenamiento.';
 
 export function getWhatsAppUrl(message: string = WHATSAPP_DEFAULT_MESSAGE): string {
